@@ -4,7 +4,7 @@
 
 :woman_student: Graduanda do curso de Ciência da Computação na Universidade Federal da Fronteira Sul - UFFS Campus Chapecó - SC.
 
-:computer: Cientista de dados em transição de carreira.
+:computer: Cientista.
 
 :two_hearts: Apaixonada pelo mundo da inteligência artificial e de um bom café!
 
