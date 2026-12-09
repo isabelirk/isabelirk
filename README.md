@@ -1,6 +1,6 @@
 # <Hello Word!/> :wave:
 
-<img src="./Capa.png" width="1920px">
+<!--  <img src="./Capa.png" width="1920px"> -->
 
 :woman_student: Graduanda do curso de Ciência da Computação na Universidade Federal da Fronteira Sul - UFFS Campus Chapecó - SC.
 
